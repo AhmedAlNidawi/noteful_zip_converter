@@ -6,7 +6,7 @@ This converts any zip, rar or folder of PDFs into one Noteful can import. It als
 
 ## Use it in your browser
 
-**https://AhmedAlNidawi.github.io/changelater/**
+**https://AhmedAlNidawi.github.io/noteful_zip_converter/**
 
 Works on an iPad, a phone or a computer, with nothing to install. Choose your zip, press Save zip, then import it into Noteful.
 
